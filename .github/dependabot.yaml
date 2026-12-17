@@ -7,6 +7,7 @@ updates:
     directories:
       - "/"
       - "/code-review"
+      - "/setup-gcp-gradle-build-cache"
       - "/setup-kotlin-multiplatform"
     schedule:
       interval: "monthly"
