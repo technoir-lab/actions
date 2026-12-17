@@ -27,7 +27,7 @@ steps:
       cache-provider: basic
 
   - name: Set up GCP Gradle build cache
-    uses: technoir-lab/actions/setup-gcp-gradle-build-cache@v1.2.1
+    uses: technoir-lab/actions/setup-gcp-gradle-build-cache@v1.2.2
 
   - name: Build with Gradle
     run: ./gradlew build

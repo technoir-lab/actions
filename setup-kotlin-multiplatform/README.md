@@ -23,7 +23,7 @@ steps:
       cache-provider: basic
 
   - name: Set up KMP
-    uses: technoir-lab/actions/setup-kotlin-multiplatform@v1.0.0
+    uses: technoir-lab/actions/setup-kotlin-multiplatform@v1.2.2
 
   - name: Build with Gradle
     run: ./gradlew build

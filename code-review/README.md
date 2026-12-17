@@ -33,7 +33,7 @@ jobs:
 
     steps:
       - name: Review
-        uses: technoir-lab/actions/code-review@v1.1.2
+        uses: technoir-lab/actions/code-review@v1.2.2
         with:
           claude-code-oauth-token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
 ```
