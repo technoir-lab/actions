@@ -18,7 +18,7 @@ runs:
     - name: Cache Kotlin/Native toolchains
       id: cache
       if: inputs.cache-read-only != 'true'
-      uses: actions/cache@v6.1.0
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       with:
         path: ~/.konan
         key: konan-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('settings.gradle.kts') }}
@@ -26,7 +26,7 @@ runs:
     - name: Restore Kotlin/Native toolchains
       id: restore
       if: inputs.cache-read-only == 'true'
-      uses: actions/cache/restore@v6.1.0
+      uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       with:
         path: ~/.konan
         key: konan-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('settings.gradle.kts') }}

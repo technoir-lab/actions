@@ -21,7 +21,7 @@ Update the relevant action README when changing inputs, outputs, defaults, or ex
 
 ## Coding Style & Naming Conventions
 
-Use two-space YAML indentation, `action.yml` for action metadata, and `.yaml` for workflows. Name action directories, input keys, and step IDs in lowercase kebab-case, such as `cache-read-only`. Declare `shell: bash` for composite `run` steps and quote shell variables. Pin external `uses:` dependencies to exact version tags, following existing files.
+Use two-space YAML indentation, `action.yml` for action metadata, and `.yaml` for workflows. Name action directories, input keys, and step IDs in lowercase kebab-case, such as `cache-read-only`. Declare `shell: bash` for composite `run` steps and quote shell variables. Pin `uses:` dependencies to full commit SHAs with the exact version tag in a trailing comment, such as `# v7.0.1`.
 
 ## Testing Guidelines
 
